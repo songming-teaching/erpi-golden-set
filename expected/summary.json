@@ -1,0 +1,15 @@
+{
+  "n_pairs": 99,
+  "n_molecules": 62,
+  "panel_correct": 71,
+  "panel_wrong": 28,
+  "base_correct": 74,
+  "base_accuracy": 0.7475,
+  "panel_accuracy": 0.7172,
+  "evidence_molecules": 62,
+  "decision_rule": {
+    "threshold": 0.5,
+    "note": "binary decision = prob >= 0.5; no threshold tuning"
+  },
+  "tolerance": 0.0001
+}
